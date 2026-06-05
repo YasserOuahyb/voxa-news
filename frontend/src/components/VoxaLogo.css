@@ -1,0 +1,44 @@
+.voxa-logo {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.4rem 0.6rem;
+  cursor: pointer;
+  user-select: none;
+  border-radius: 10px;
+  transition: background 0.15s;
+}
+
+.voxa-logo:hover {
+  background: var(--bg-hover);
+}
+
+.voxa-logo__icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  filter: drop-shadow(0 2px 8px rgba(124, 58, 237, 0.45));
+}
+
+.voxa-logo__text {
+  font-size: 1.2rem;
+  font-weight: 800;
+  letter-spacing: -0.4px;
+  color: var(--text-primary);
+}
+
+.voxa-logo__news {
+  color: var(--text-secondary);
+  margin-left: 2px;
+  font-weight: 500;
+}
+
+.voxa-logo--xl .voxa-logo__text {
+  font-size: 2rem;
+  letter-spacing: -0.8px;
+}
+
+.voxa-logo--xl .voxa-logo__news {
+  font-size: 2rem;
+}

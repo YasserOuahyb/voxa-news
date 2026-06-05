@@ -1,0 +1,23 @@
+# Dépendances Node.js
+node_modules/
+
+# Build Vite (recréé dans le conteneur)
+dist/
+
+# Variables d'environnement
+.env
+.env.*
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+
+# Éditeur
+.vscode/
+.idea/
+*.swp
+
+# Système
+.DS_Store
+Thumbs.db

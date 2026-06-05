@@ -1,0 +1,30 @@
+# Dépendances Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+
+# Environnements virtuels
+.venv/
+venv/
+env/
+
+# Variables d'environnement
+.env
+.env.*
+
+# Tests
+.pytest_cache/
+tests/
+pytest.ini
+
+# Éditeur
+.vscode/
+.idea/
+*.swp
+
+# Système
+.DS_Store
+Thumbs.db

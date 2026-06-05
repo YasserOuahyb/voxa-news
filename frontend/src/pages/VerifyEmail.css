@@ -1,0 +1,112 @@
+.verify-card {
+  max-width: 440px;
+}
+
+.verify-state {
+  text-align: center;
+  padding: 8px 0;
+}
+
+.verify-state h2 {
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin: 12px 0 8px;
+}
+
+.verify-state p {
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+  line-height: 1.6;
+  margin: 0 0 8px;
+}
+
+.verify-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  font-size: 1.8rem;
+  background: rgba(139, 92, 246, 0.12);
+  border: 1.5px solid rgba(139, 92, 246, 0.3);
+  margin: 4px auto 4px;
+}
+
+.verify-icon.success {
+  background: rgba(34, 197, 94, 0.12);
+  border-color: rgba(34, 197, 94, 0.3);
+  color: #22c55e;
+  font-size: 1.6rem;
+  font-weight: 700;
+}
+
+.verify-icon.error {
+  background: rgba(239, 68, 68, 0.12);
+  border-color: rgba(239, 68, 68, 0.3);
+  color: #ef4444;
+  font-size: 1.4rem;
+  font-weight: 700;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+.verify-icon.spin {
+  animation: spin 1s linear infinite;
+  font-size: 1.6rem;
+}
+
+.verify-divider {
+  height: 1px;
+  background: rgba(255, 255, 255, 0.07);
+  margin: 20px 0;
+}
+
+.verify-hint {
+  font-size: 0.82rem !important;
+  color: rgba(255, 255, 255, 0.35) !important;
+  margin-bottom: 12px !important;
+}
+
+.verify-resend-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.verify-resend-form input {
+  width: 100%;
+  padding: 11px 14px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 10px;
+  color: var(--text-primary);
+  font-size: 0.9rem;
+  outline: none;
+  box-sizing: border-box;
+  transition: border-color 0.2s;
+}
+
+.verify-resend-form input:focus {
+  border-color: var(--accent-purple);
+}
+
+.btn-secondary {
+  display: inline-block;
+  padding: 11px 24px;
+  border: 1.5px solid rgba(139, 92, 246, 0.4);
+  border-radius: 10px;
+  color: var(--accent-purple);
+  font-size: 0.9rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.2s ease;
+}
+
+.btn-secondary:hover {
+  background: rgba(139, 92, 246, 0.08);
+  border-color: var(--accent-purple);
+}
